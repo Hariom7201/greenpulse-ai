@@ -1,0 +1,6 @@
+pathway
+streamlit
+pandas
+numpy
+scikit-learn
+google-generativeai
